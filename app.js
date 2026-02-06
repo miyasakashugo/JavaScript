@@ -90,9 +90,6 @@ console.log(x + 'を' + y + 'で割った余りは' + remainder(x, y) + 'です�
 
 let random = Math.floor(Math.random() * 10);
 console.log(random);
-//Math.random()→ 0〜1 未満の小数
-//* 10→ 0〜9.999...
-//Math.floor()→ 小数点を切り捨て→ 0〜9
 
 setTimeout(function() {
   console.log('Hello World!');
@@ -124,5 +121,3 @@ for (let i = 0; i <  mixed.length; i++) {
     console.log('not number');
   }
 }
-
-//レングスは要素数
