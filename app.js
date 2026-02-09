@@ -3,7 +3,8 @@ let age = 28;
 console.log('私のニックネームは' + nickname + 'です。年齢は' + age + '歳です。');
 
 let languages = ['JavaScript', 'PHP', 'Ruby', 'Python', 'Go'];
-console.log('私の好きな言語は' + languages[0] + 'です。次は' + languages[3] + 'を勉強してみたいです。');
+let languagesText = `私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`;
+console.log(languagesText);
 
 let user = {
   name: 'John',
@@ -32,7 +33,8 @@ let playerList = [
 ];
 console.log(playerList[1].favorites[1]);
 
-console.log((playerList[0].age + playerList[1].age + playerList[2].age) / 3);
+const averageAge = playerList.reduce((sum, player) => sum + player.age, 0) / playerList.length;
+console.log(averageAge);
 
 
 function sayHello() {
@@ -107,16 +109,19 @@ if (num == 0) {
 let numbers = [];
 let sum = 0;
 for (let i = 0; i < 100; i++) {
-  console.log(i);
+  numbers.push(i);
 }
+console.log(numbers);
 
 let mixed = [4, '2', 5, '8', '9', 0, 1];
 for (let i = 0; i <  mixed.length; i++) {
   const value = mixed[i];
-  if (value % 2 === 0 && typeof value === 'number') {
-    console.log('even');
-  } else if (value % 2 !== 0 && typeof value === 'number') {
-    console.log('odd');
+    if (typeof value === 'number') {
+    if (value % 2 === 0) {
+      console.log('even');
+    } else {
+      console.log('odd');
+    }
   } else {
     console.log('not number');
   }
